@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Face2Profile Dataset</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        max-width: 800px;
+        margin: auto;
+        padding: 2rem;
+        background-color: #f9f9f9;
+        color: #333;
+      }
+      h1,
+      h2 {
+        color: #004080;
+      }
+      .box {
+        background: #ffffff;
+        padding: 1.5rem;
+        border-radius: 8px;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+      }
+      footer {
+        margin-top: 3rem;
+        font-size: 0.9em;
+        color: #777;
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="box">
+      <h1>
+        Face2Profile: A Face-and-URL Dataset for Open-Ended Profile Construction
+      </h1>
+      <p><strong>Version:</strong> 1.0</p>
+      <p><strong>Provider:</strong> North South University, Bangladesh</p>
+      <p>
+        <strong>Maintainer:</strong> Dr. Shafin Rahman, Department of Electrical
+        and Computer Engineering
+      </p>
+
+      <h2>Abstract</h2>
+      <p>
+        Profile construction using human faces and probable URLs (likely
+        containing biographical and professional information) is a critical
+        challenge in multimodal AI. It involves extracting structured,
+        identity-specific information by integrating visual and textual
+        modalities. Existing datasets in this domain have poor demographic
+        diversity, lack factual information in the real world, and minimal
+        alignment between visual identity and textual evidence. These
+        limitations make creating and evaluating vision language models
+        (generating personalized summaries for individuals) challenging. To
+        address these issues, we introduce a novel dataset, Face2Profile, which
+        has approximately 10K publicly available facial images, names of the
+        person, professional details of the person, curated sets of positive
+        images that contain the person's information and negative or misleading
+        web links, and peer-reviewed human-written summaries. In addition, the
+        dataset emphasizes demographic diversity and includes challenging visual
+        conditions such as poor lighting, occluded faces, or nonfrontal
+        viewpoints to reflect real-world scenarios. It includes rigorous
+        demographic stratification and annotation to ensure diversity, factual
+        consistency, and relevance in real-world scenarios. We benchmark
+        generative performance by evaluating GPT-4o and DeepSeek R1 using
+        Bilingual Evaluation Understudy (BLEU) and a novel Custom-BLEU metric
+        that penalizes missing identity elements such as names and occupations.
+        Our analysis shows that GPT-4o and DeepSeek-R1 produce fluent summaries
+        but frequently omit key factual content. We further evaluate lightweight
+        language models—Phi-3 Mini and DeepSeek-1.5B—using an Entity Coverage
+        Score (ECS) to assess the factual precision of structured output
+        summaries by Small Language Models. This benchmark offers a novel
+        perspective on identity-based profile construction by evaluating the
+        models in a zero-shot setting without any model fine-tuning or
+        task-specific training, and establishes a challenging benchmark dataset
+        for future research on the multimodal profile construction task.
+      </p>
+
+      <h2>How to Access the Dataset</h2>
+      <p>
+        The dataset is not publicly downloadable. To request access, please send
+        an email to:
+      </p>
+      <p>
+        <strong>Email:</strong>
+        <a
+          href="mailto:shafin.rahman@northsouth.edu?subject=Request%20for%20Face2Profile%20Dataset%20Access"
+        >
+          shafin.rahman@northsouth.edu
+        </a>
+      </p>
+
+      <h3>Your Email Must Include:</h3>
+      <ul>
+        <li>Your full name</li>
+        <li>Your institutional affiliation or team name</li>
+        <li>A short abstract of your research</li>
+        <li>Why you need the dataset</li>
+      </ul>
+
+      <p>
+        Please include
+        <strong>"Request for Face2Profile Dataset Access"</strong> in the
+        subject line.
+      </p>
+
+      <p>
+        Note: The dataset is provided strictly for non-commercial academic
+        research purposes. By requesting the dataset, you agree to abide by the
+        terms and conditions laid out in the Data Use and Confidentiality
+        Agreement.
+      </p>
+    </div>
+
+    <footer>&copy; 2025 North South University. All rights reserved.</footer>
+  </body>
+</html>
